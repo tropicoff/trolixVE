@@ -1,0 +1,9 @@
+pour commencer installer QEMU
+dans le terminal :
+sudo apt update && sudo apt install qemu-system -y && sudo apt install python3-tk
+
+puis deplace le fichier "iso-temp" dans le fichier /home 
+
+pour que sa fonctionne il faut metre des iso dans le fichier "iso-temp"
+
+et que tu execute le script tu a la fenetre de trolixVE qui souvre et tu a juste a selectionner ton iso et apres faire t'es test
